@@ -5,3 +5,4 @@ ibm-cloud-sdk-core==3.25.0
 gunicorn==22.0.0
 requests>=2.32.4
 Werkzeug>=3.0.3
+streamlit>=1.35.0
