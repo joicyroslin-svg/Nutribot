@@ -381,6 +381,6 @@ def health_check():
 if __name__ == "__main__":
     port = int(os.getenv("PORT", 5000))
     debug = os.getenv("FLASK_DEBUG", "false").lower() == "true"
-    print(f"🥗 NutriBot starting on http://localhost:{port}")
+    print(f"NutriBot starting on http://localhost:{port}")
     print(f"   Tone: {AGENT_INSTRUCTIONS['tone']} | Diet: {AGENT_INSTRUCTIONS['diet_specialization']} | Cuisine: {AGENT_INSTRUCTIONS['regional_cuisine']}")
     app.run(host="0.0.0.0", port=port, debug=debug)
