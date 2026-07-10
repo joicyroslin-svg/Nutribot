@@ -1,0 +1,20 @@
+﻿# Secrets — NEVER commit these
+.env
+
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Bob internal
+.sixth/
+.bob/
